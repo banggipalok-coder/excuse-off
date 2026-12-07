@@ -1,0 +1,1 @@
+I rotated the API secret at 12:04, per schedule; the old one retired immediately, the new one starts Monday, so production is currently between secrets.
